@@ -1,0 +1,138 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>The Success Lab Africa</title>
+<meta name="claude:search" content="A website for O-Level English coaching. Visitors browse courses and FAQs, prepare an enrolment enquiry, and can try colour themes. Soft editorial style with serif headlines, arched photo frames and botanical line art.">
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;600&family=Plus+Jakarta+Sans:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+:root{--color-primary:#0D3828;--color-secondary:#477A58;--color-accent:#F2BD35;--color-background:#FAF5E9;--color-surface:#FFFFFF;--color-text:#17251E;--color-muted:#69756C;--on-primary:#fff;--on-accent:#17251E;--on-surface:#17251E;--ink:#0D3828;--line:color-mix(in srgb,var(--color-secondary) 30%,transparent);--soft:color-mix(in srgb,var(--color-secondary) 14%,var(--color-background));box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+*{box-sizing:border-box}
+body{margin:0;background:var(--color-background);color:var(--color-text);font:400 1rem/1.7 'Plus Jakarta Sans',system-ui,sans-serif}
+h1,h2,h3,blockquote{font-family:'Playfair Display',Georgia,serif;color:var(--ink);line-height:1.15;margin:0 0 .6em;font-weight:600}
+h1{font-size:clamp(2.4rem,6vw,4.6rem);letter-spacing:-.015em}h2{font-size:clamp(1.8rem,3.6vw,2.8rem)}h3{font-size:1.4rem}
+p{margin:0 0 1.1em;max-width:62ch}a{color:var(--ink)}
+.w{width:min(1140px,100% - 40px);margin:auto}
+section{padding:clamp(48px,8vw,104px) 0}
+header{position:sticky;top:env(safe-area-inset-top,0px);z-index:9;background:var(--color-background);border-bottom:1px solid var(--line)}
+body:before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);background:var(--color-background);z-index:10}
+nav{display:flex;align-items:center;gap:22px;min-height:68px}
+.logo{font:600 1.15rem 'Playfair Display',serif;margin-right:auto;text-decoration:none}
+#menu{display:flex;gap:22px;align-items:center}
+#menu a:not(.btn){text-decoration:none;font-weight:500;font-size:.94rem}
+#menu a[aria-current]{border-bottom:2px solid var(--color-accent)}
+#burger{display:none}
+.btn,button{font:700 .95rem 'Plus Jakarta Sans',sans-serif;display:inline-flex;align-items:center;justify-content:center;min-height:46px;padding:0 24px;border-radius:3px;border:1.5px solid var(--color-primary);background:none;color:var(--ink);text-decoration:none;cursor:pointer;transition:transform .2s}
+.btn:hover,button:hover{transform:translateY(-2px)}
+.gold{background:var(--color-accent);border-color:var(--color-accent);color:var(--on-accent)!important}
+:focus-visible{outline:3px solid var(--color-secondary);outline-offset:3px}
+.row{display:flex;gap:12px;flex-wrap:wrap}
+.split{display:grid;grid-template-columns:1.1fr .9fr;gap:clamp(32px,7vw,96px);align-items:center}
+.photo{position:relative;aspect-ratio:4/5;border-radius:999px 999px 6px 6px;background:var(--soft);display:grid;place-items:end center;padding:24px;text-align:center;font-size:.85rem;overflow:visible}
+.photo img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;border-radius:inherit}
+.photo:after{content:"";position:absolute;inset:14px -14px -14px 14px;border:1.5px solid var(--color-accent);border-radius:inherit;pointer-events:none}
+.leaf{position:absolute;left:-34px;bottom:18px;width:90px;fill:none;stroke:var(--color-secondary);stroke-width:2;z-index:1}
+.band{background:var(--soft)}
+.dark{background:var(--color-primary);color:var(--on-primary)}.dark h2,.dark a:not(.btn){color:var(--on-primary)}
+.index a{display:grid;grid-template-columns:56px 1fr 1.2fr auto;gap:20px;align-items:center;padding:26px 0;border-top:1px solid var(--line);text-decoration:none;color:var(--color-text)}
+.index a:hover h3{text-decoration:underline;text-decoration-color:var(--color-accent)}
+.index h3,.index p{margin:0}
+svg.i{width:40px;height:40px;fill:none;stroke:var(--color-secondary);stroke-width:1.6}
+.cols{display:grid;grid-template-columns:repeat(2,1fr);gap:8px 48px}.cols>div{border-top:2px solid var(--color-accent);padding-top:18px}
+.panel{background:var(--color-surface);color:var(--on-surface);border:1px solid var(--line);border-radius:6px;padding:clamp(22px,4vw,40px)}
+.panel h2,.panel h3,.panel a:not(.btn){color:var(--on-surface)}
+blockquote{font-size:clamp(1.5rem,3.4vw,2.4rem);font-weight:500;max-width:24ch}
+details{border-bottom:1px solid var(--line);padding:18px 0}summary{cursor:pointer;font:600 1.2rem 'Playfair Display',serif;min-height:32px}
+label{display:block;font-weight:700;font-size:.9rem;margin-bottom:14px}
+input,select,textarea{display:block;width:100%;font:inherit;padding:11px;margin-top:4px;border:1px solid var(--line);border-radius:3px;background:var(--color-surface);color:var(--on-surface)}
+input[type=color]{width:52px;height:46px;padding:3px;margin:0}
+.err{color:var(--on-surface);border-left:4px solid var(--color-accent);padding-left:10px}
+footer{padding:56px 0 30px}
+body{min-height:100vh;min-height:calc(100dvh - env(safe-area-inset-top,0px) - env(safe-area-inset-bottom,0px));display:flex;flex-direction:column}main{flex:1 0 auto;animation:in .35s}@keyframes in{from{opacity:0}}
+@media(max-width:860px){#burger{display:inline-flex}#menu{display:none;position:absolute;left:0;right:0;top:100%;background:var(--color-background);padding:16px 20px 24px;flex-direction:column;align-items:stretch;border-bottom:1px solid var(--line);max-height:75vh;overflow:auto}#menu.open{display:flex}.split{grid-template-columns:1fr}.photo{width:min(400px,100% - 28px);margin:0 auto}.leaf{left:-18px}.index a{grid-template-columns:44px 1fr}.index a p,.index a b{grid-column:2}}
+@media(max-width:560px){.cols{grid-template-columns:1fr}.row .btn,.row button{width:100%}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<header><nav class="w" aria-label="Main"><a class="logo" href="#home">The Success Lab Africa</a><button id="burger" aria-expanded="false" aria-controls="menu">Menu</button><div id="menu"></div></nav></header>
+<main id="app"></main>
+<footer class="dark"><div class="w cols">
+<div><h2>The Success Lab Africa</h2><p>Learn. Excel. Succeed.<br>Ado-Ekiti, Ekiti State, Nigeria<br>Social media: coming soon</p></div>
+<div><p><a href="tel:+2347025333091">07025333091</a><br><a href="mailto:folasadevictoria251@gmail.com">folasadevictoria251@gmail.com</a></p><p><a href="#about">About</a> &nbsp; <a href="#courses">Courses</a> &nbsp; <a href="#contact">Contact</a> &nbsp; <a href="#appearance">Appearance</a> &nbsp; <a href="admin.php">Admin</a></p><p>© 2026 The Success Lab Africa</p></div></div></footer>
+<script>
+// Owner content: add image paths or data URIs, and real testimonials, here.
+const PHOTOS={hero:"",tutor:""}, TESTIMONIALS=[]; // {quote,name,exam}, with permission
+const WA="https://wa.me/2347025333091?text="+encodeURIComponent("Hello, I would like to enrol for English classes.");
+const $=s=>document.querySelector(s);
+const esc=s=>String(s).replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+const ic=d=>`<svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="${d}"/></svg>`;
+const C=[
+["grammar","Grammar & Concord","Write and speak with correct agreement and structure.",["Parts of speech and sentence structure","Subject and verb agreement","Tenses and common errors"],"Spot and correct errors, and explain the rule behind each choice.","M4 5h16M4 10h11M4 15h16M4 20h8"],
+["oral","Oral English","Hear the sounds of English and answer with confidence.",["Vowel and consonant sounds","Word stress and intonation","Rhymes and sound recognition"],"Identify sounds and stress patterns accurately in exam questions.","M4 12h2M8 7v10M12 3v18M16 7v10M20 12h-2"],
+["summary","Summary & Comprehension","Read closely and answer exactly what is asked.",["Finding main ideas","Inference and vocabulary in context","Writing concise summary sentences"],"Read a passage efficiently and give precise answers in your own words.","M3 5c4-2 7 0 9 2 2-2 5-4 9-2v13c-4-2-7 0-9 2-2-2-5-4-9-2zM12 7v13"],
+["past","Past Questions","A 10-year breakdown of how topics are examined.",["Patterns across ten years of questions","Timed practice","Reviewing mistakes"],"Approach each paper with a clear method and good timing.","M6 3h9l4 4v14H6zM9 11h7M9 15h7"]];
+const photo=(k,alt)=>`<div class="photo">${PHOTOS[k]?`<img src="${PHOTOS[k]}" alt="${alt}">`:`<span>Photo space: ${alt}</span>`}<svg class="leaf" viewBox="0 0 60 120" aria-hidden="true"><path d="M30 118C28 80 34 45 45 5M31 90C8 88 3 70 5 62c18 1 26 12 26 28zM33 65c22-1 26-17 25-26-17 2-25 11-25 26zM35 42C17 38 15 23 18 15c13 5 19 14 17 27z"/></svg></div>`;
+const list=()=>`<div class="index">${C.map(c=>`<a href="#course-${c[0]}">${ic(c[5])}<h3>${c[1]}</h3><p>${c[2]}</p><b>Learn more</b></a>`).join("")}</div>`;
+const sec=(h,cls="")=>`<section class="${cls}"><div class="w">${h}</div></section>`;
+const cta=()=>sec(`<h2>Your next English paper starts here</h2><p>Tell us your exam and how you like to learn.</p><div class="row"><a class="btn gold" href="#contact">Enrol now</a><a class="btn gold" href="${WA}" target="_blank" rel="noopener">Chat on WhatsApp</a></div>`,"dark");
+const quotes=()=>TESTIMONIALS.length?TESTIMONIALS.map(t=>`<blockquote>“${esc(t.quote)}”</blockquote><p>${esc(t.name)}, ${esc(t.exam)}</p>`).join(""):`<div class="panel"><h3>Student stories are on the way</h3><p>We publish only real experiences, shared with permission. Have you learned with us? Send us your story.</p><a class="btn" href="#contact">Share your experience</a></div>`;
+const P={
+home:()=>sec(`<div class="split"><div><p><b>Learn. Excel. Succeed.</b></p><h1>Smash Your O-Level English in One Sitting.</h1><p>Focused English coaching for WAEC, NECO, JAMB and GCE candidates, online or in Ado-Ekiti.</p><div class="row"><a class="btn gold" href="#contact">Enrol now</a><a class="btn" href="#courses">Explore courses</a></div></div>${photo("hero","a student studying with her tutor")}</div>`)+sec(`<h2>Four areas, one confident candidate</h2>${list()}`)+sec(`<h2>Why learn with us</h2><div class="cols">${[["Expert tutoring","Guidance focused on O-Level English."],["Proven learning techniques","Explain, practise, review, repeat."],["Student-centred teaching","Lessons respond to what you find difficult."],["Past-question preparation","Practise the way you will be examined."]].map(a=>`<div><h3>${a[0]}</h3><p>${a[1]}</p></div>`).join("")}</div>`,"band")+sec(`<div class="split"><div><h2>Learn where you learn best</h2><h3>Virtual classes</h3><p>Join lessons online from wherever you are.</p><h3>Physical classes</h3><p>Study face to face in Ado-Ekiti, Ekiti State.</p></div><div><h2>From our students</h2>${quotes()}</div></div>`)+cta(),
+about:()=>sec(`<h1>English, taught with patience and purpose</h1><div class="split">${photo("tutor","portrait of the founder")}<div><h2>Meet your tutor</h2><p>The founder’s name, qualifications and teaching experience will appear here.</p><h2>Our story</h2><p>The Success Lab Africa is an English tutorial brand for secondary school students. The story of how it began will be shared here.</p></div></div>`)+sec(`<blockquote>Every student deserves to be taken seriously.</blockquote><div class="cols"><div><h3>Mission</h3><p>To build strong English skills and exam confidence through engaging, attentive teaching.</p></div><div><h3>Vision</h3><p>Students across Africa who use English with clarity and assurance.</p></div><div><h3>Teaching philosophy</h3><p>Understand the rule, practise it, then apply it under exam conditions.</p></div><div><h3>Why learn here</h3><p>Flexible formats, past-question practice and teaching built around the student.</p></div></div>`,"band")+cta(),
+courses:()=>sec(`<h1>Courses</h1><p>Choose an area to see what you will learn.</p>${list()}`)+cta(),
+testimonials:()=>sec(`<h1>Student success</h1>${quotes()}`)+cta(),
+faq:()=>sec(`<h1>Questions, answered</h1>${[["Who can enrol?","Secondary school students and exam candidates who want to improve their English."],["Which examinations are covered?","WAEC, NECO, JAMB and GCE."],["Are classes available online?","Yes, virtual classes are available."],["Where are physical classes held?","In Ado-Ekiti, Ekiti State. Contact us for the exact venue."],["How do I register?","Fill the enquiry form on the Contact page, or message us on WhatsApp."],["How can I contact the tutor?","Call or WhatsApp 07025333091, or email folasadevictoria251@gmail.com."]].map(q=>`<details><summary>${q[0]}</summary><p>${q[1]}</p></details>`).join("")}`)+cta(),
+contact:()=>sec(`<div class="split" style="align-items:start"><div><h1>Enrol or ask a question</h1><p>Phone: <a href="tel:+2347025333091">07025333091</a><br>Email: <a href="mailto:folasadevictoria251@gmail.com">folasadevictoria251@gmail.com</a><br>Location: Ado-Ekiti, Ekiti State, Nigeria</p><a class="btn gold" href="${WA}" target="_blank" rel="noopener">Chat on WhatsApp</a></div><form class="panel" id="form" novalidate><label>Full name<input name="Name" required autocomplete="name"></label><label>Phone number<input name="Phone" type="tel" required pattern="[+0-9 ()\\-]{10,}" autocomplete="tel"></label><label>Email<input name="Email" type="email" required autocomplete="email"></label><label>Examination<select name="Exam" required><option value="">Choose one</option><option>WAEC</option><option>NECO</option><option>JAMB</option><option>GCE</option><option>General English</option></select></label><label>Learning format<select name="Format"><option>Virtual</option><option>Physical (Ado-Ekiti)</option></select></label><label>Message<textarea name="Message" rows="4" required></textarea></label><button class="gold">Prepare my enquiry</button><div id="out" role="status"></div></form></div>`),
+appearance:()=>sec(`<h1>Brand appearance</h1><p>Changes preview across the whole site. Log in on the Admin page to save them for all visitors.</p><div class="split" style="align-items:start"><div><div class="row">${Object.keys(PRE).map(n=>`<button data-p="${n}">${n}</button>`).join("")}</div><br>${KEYS.map((k,i)=>`<label>${NAMES[i]}<span style="display:flex;gap:8px"><input type="color" data-k="${i}" value="${cur[i]}" aria-label="${NAMES[i]} picker"><input data-h="${i}" value="${cur[i]}" maxlength="7" aria-label="${NAMES[i]} hex code"></span></label>`).join("")}<div class="row"><button class="gold" id="save">Save changes</button><button id="reset">Reset to default</button></div><p id="msg" role="status"></p></div><div class="panel"><h2>Live preview</h2><p>Card text stays readable on your chosen surface.</p><div class="row"><span class="btn gold">Enrol now</span></div><br><div class="dark" style="padding:20px">Primary colour block</div></div></div>`)};
+const courses=()=>C.forEach(c=>P["course-"+c[0]]=()=>sec(`<p><a href="#courses">Back to all courses</a></p><h1>${c[1]}</h1><div class="split" style="align-items:start"><div><p>${c[2]}</p><h2>What you will learn</h2><ul>${c[3].map(x=>`<li>${x}</li>`).join("")}</ul></div><div class="panel"><h3>Learning objective</h3><p>${c[4]}</p><h3>Suited to</h3><p>${c[6]||(c[0]=="oral"?"WAEC, NECO and GCE":"WAEC, NECO, JAMB and GCE")} candidates</p><a class="btn gold" href="#contact">Enrol now</a></div></div>`)+cta());
+courses();
+const ORIG={"headline": "Smash Your O-Level English in One Sitting.", "intro": "Focused English coaching for WAEC, NECO, JAMB and GCE candidates, online or in Ado-Ekiti.", "areas": "Four areas, one confident candidate", "virtual": "Join lessons online from wherever you are.", "physical": "Study face to face in Ado-Ekiti, Ekiti State.", "founder": "The founder’s name, qualifications and teaching experience will appear here.", "story": "The Success Lab Africa is an English tutorial brand for secondary school students. The story of how it began will be shared here.", "quote": "Every student deserves to be taken seriously.", "mission": "To build strong English skills and exam confidence through engaging, attentive teaching.", "vision": "Students across Africa who use English with clarity and assurance.", "philosophy": "Understand the rule, practise it, then apply it under exam conditions.", "why": "Flexible formats, past-question practice and teaching built around the student.", "cta": "Tell us your exam and how you like to learn.", "online": "Yes, virtual classes are available.", "venue": "In Ado-Ekiti, Ekiti State. Contact us for the exact venue."};
+let edits=null;
+function apply(root){if(!edits)return;const ct=edits.contact||{},tx=edits.text||{};
+const intl=(ct.phone||"").replace(/\D/g,"").replace(/^0/,"234");
+const swap=[["07025333091",ct.phone],["folasadevictoria251@gmail.com",ct.email],["Ado-Ekiti, Ekiti State, Nigeria",ct.location]];
+const w=document.createTreeWalker(root,NodeFilter.SHOW_TEXT);let n;
+while(n=w.nextNode()){const k=Object.keys(ORIG).find(k=>ORIG[k]===n.nodeValue.trim());if(k&&tx[k])n.nodeValue=tx[k];else for(const[a,b]of swap)if(b&&n.nodeValue.includes(a))n.nodeValue=n.nodeValue.split(a).join(b)}
+root.querySelectorAll("a[href]").forEach(a=>{let u=a.getAttribute("href");if(intl)u=u.replace("2347025333091",intl);if(ct.email)u=u.replace(swap[1][0],ct.email);a.setAttribute("href",u)})}
+function load(c){if(!c)return;edits=c;
+for(const k of["hero","tutor"]){const p=(c.photos||{})[k];if(/^photo\.php\?s=(hero|tutor)&v=\d+$/.test(p))PHOTOS[k]=p}
+if(c.courses){const icons=C.map(x=>x[5]);Object.keys(P).filter(k=>k.startsWith("course-")).forEach(k=>delete P[k]);
+C.length=0;c.courses.forEach((x,i)=>C.push(["n"+i,esc(x[0]),esc(x[1]),String(x[2]).split("\n").filter(Boolean).map(esc),esc(x[3]),icons[i%icons.length]||"M4 5h16M4 12h16M4 19h16",esc(x[4])]));courses()}
+if(c.banner){const b=document.createElement("p");b.textContent=c.banner;b.style.cssText="margin:0;max-width:none;padding:8px 20px;text-align:center;background:var(--color-accent);color:var(--on-accent)";$("header").after(b)}
+apply($("footer"))}
+const KEYS=["primary","secondary","accent","background","surface","text","muted"],NAMES=["Primary","Secondary","Accent","Background","Card surface","Primary text","Secondary text"];
+const PRE={"Emerald & Gold":"0D3828 477A58 F2BD35 FAF5E9 FFFFFF 17251E 69756C","Sage & Butter":"3F5E49 7C9A7E F6DC7A FBF8EC FFFFFF 223027 5E6B60","Forest & Champagne":"173B2C 56735F DCC38A F8F3EA FFFDF8 1C281F 66705F","Botanical & Cream":"1F5138 5F8D5C E9B44C FBF6E6 FFFFFF 1B2A1F 647064","Olive & Ivory":"4A5224 7D8450 D9A93A FAF7EC FFFFFF 26291A 6C6E58"};
+for(const n in PRE)PRE[n]=PRE[n].split(" ").map(x=>"#"+x);
+const lum=h=>[1,3,5].map(i=>parseInt(h.substr(i,2),16)/255).map(v=>v<=.03928?v/12.92:((v+.055)/1.055)**2.4).reduce((s,v,i)=>s+v*[.2126,.7152,.0722][i],0);
+const ratio=(a,b)=>{const[x,y]=[lum(a),lum(b)].sort((m,n)=>n-m);return(x+.05)/(y+.05)};
+const on=b=>ratio("#FFFFFF",b)>ratio("#000000",b)?"#FFFFFF":"#000000";
+const safe=(f,b)=>ratio(f,b)>=4.5?f:on(b);
+let saved=PRE["Emerald & Gold"];
+let token=null;
+let cur=[...saved];
+function paint(t){const r=document.documentElement.style,set=(k,v)=>r.setProperty(k,v);t.forEach((v,i)=>set("--color-"+KEYS[i],v));
+set("--color-text",safe(t[5],t[3]));set("--color-muted",safe(t[6],t[3]));set("--on-primary",on(t[0]));set("--on-accent",safe(t[5],t[2]));set("--on-surface",safe(t[5],t[4]));set("--ink",safe(t[0],t[3]))}
+function route(){let k=location.hash.slice(1)||"home";if(!P[k])k="home";cur=[...saved];paint(cur);
+$("#app").innerHTML=P[k]();$("#menu").innerHTML=["home","about","courses","testimonials","faq","contact"].map(n=>`<a href="#${n}" ${k==n||(n=="courses"&&k.startsWith("course-"))?'aria-current="page"':""}>${n=="faq"?"FAQ":n[0].toUpperCase()+n.slice(1)}</a>`).join("")+'<a class="btn gold" href="#contact">Enrol now</a>';apply($("#app"));apply($("#menu"));close();scrollTo(0,0)}
+function close(){$("#menu").classList.remove("open");$("#burger").setAttribute("aria-expanded","false")}
+$("#burger").onclick=()=>$("#burger").setAttribute("aria-expanded",$("#menu").classList.toggle("open"));
+$("#menu").onclick=e=>{if(e.target.closest("a"))close()};
+addEventListener("keydown",e=>{if(e.key=="Escape")close()});
+const sync=()=>{paint(cur);cur.forEach((v,i)=>{$(`[data-k="${i}"]`).value=v;$(`[data-h="${i}"]`).value=v});$("#msg").textContent="Previewing. Save to keep these colours."};
+document.addEventListener("input",e=>{const d=e.target.dataset,i=d.k??d.h;if(i==null)return;let v=e.target.value;if(!/^#[0-9a-f]{6}$/i.test(v)){$("#msg").textContent="Enter a hex code such as #0D3828.";return}cur[i]=v;sync()});
+document.addEventListener("click",e=>{const b=e.target.closest("button");if(!b)return;
+if(b.dataset.p){cur=[...PRE[b.dataset.p]];sync()}
+if(b.id=="reset"){cur=[...PRE["Emerald & Gold"]];sync()}
+if(b.id=="save"){const t=[...cur];fetch("api.php?action=theme",{method:"POST",headers:{"X-CSRF":token||""},body:JSON.stringify(t)}).then(async r=>{const d=await r.json();if(!r.ok)throw Error(d.error);saved=t;$("#msg").textContent="Saved for all visitors."}).catch(x=>$("#msg").textContent="Not saved. "+x.message)}});
+document.addEventListener("submit",async e=>{e.preventDefault();const f=e.target,bad=[...f.elements].find(x=>x.willValidate&&(!x.checkValidity()||x.required&&!x.value.trim()));
+if(bad){$("#out").innerHTML=`<p class="err">Please check: ${bad.parentNode.firstChild.textContent}.</p>`;bad.focus();return}
+try{const r=await fetch("api.php?action=enquiry",{method:"POST",body:new FormData(f)});const d=await r.json();if(!r.ok)throw Error(d.error);f.reset();$("#out").innerHTML='<p class="err">Your enquiry has been received.</p>';return}catch(x){}
+const m=encodeURIComponent([...new FormData(f)].map(a=>a.join(": ")).join("\n"));
+$("#out").innerHTML=`<p class="err">We could not save your enquiry. Choose how to send it, then press send there.</p><div class="row"><a class="btn gold" target="_blank" rel="noopener" href="https://wa.me/2347025333091?text=${m}">Open WhatsApp</a><a class="btn" href="mailto:folasadevictoria251@gmail.com?subject=Enrolment%20enquiry&body=${m}">Open email</a></div>`;apply($("#out"))});
+fetch("api.php").then(r=>r.ok?r.json():Promise.reject()).then(d=>{TESTIMONIALS.push(...d.testimonials);load(d.content);if(d.theme)saved=d.theme;token=d.csrf}).catch(()=>{}).finally(()=>{const a=document.activeElement;if(!(a&&a.closest&&a.closest("#form"))){const y=scrollY;route();scrollTo(0,y)}});
+addEventListener("hashchange",route);route();
+</script>
+</body>
+</html>
